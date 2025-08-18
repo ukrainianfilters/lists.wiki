@@ -2,20 +2,16 @@
 
 1. Натисніть на розширення Ghostery та виберіть пункт Ad-Blocking.
 
-<img width="374" height="472" src="https://github.com/user-attachments/assets/1ca1015d-9829-4554-b950-69351babf2a9" />
+<img width="430" height="574" alt="001" src="https://github.com/user-attachments/assets/b1b4533f-55d7-4bff-a3ef-9bc8e493bbbb" />
 
 <br><br>
 
 2. Прокрутіть до розділу Custom Filters та увімкніть його.
 
-<img width="1175" height="707" src="https://github.com/user-attachments/assets/88888eda-b18d-406d-bed2-9830c73b5e67" />
+<img width="1000" height="669" alt="002" src="https://github.com/user-attachments/assets/c79095b7-faf4-45e7-8a7f-e62571caff56" />
 
 <br><br>
 
-3. Наразі Ghostery не підтримує імпорт списків за URL, тому спершу відкрийте фільтр за його URL-адресою, скопіюйте вміст і вставте його в текстове поле розширення.
+3. Наразі Ghostery не підтримує імпорт списків, тому спершу відкрийте фільтр за його URL-адресою, скопіюйте вміст та вставте його в текстове поле.
 
-<img width="859" height="540" src="https://github.com/user-attachments/assets/24501c71-3cf4-42e8-aafa-71156980e50d" />
-
-
-
-
+<img width="1000" height="505" alt="003" src="https://github.com/user-attachments/assets/aeba57ec-ee04-4940-becf-0e9ff53440ad" />
