@@ -2,17 +2,17 @@
 
 1. Натисніть на розширення uBlock Origin та виберіть піктограму шестерні.
 
-<img width="286" height="399" src="https://github.com/user-attachments/assets/9d21de6f-0cca-4d78-aeed-d761988051d5" />
+<img width="312" height="445" alt="001" src="https://github.com/user-attachments/assets/c2ce613b-cf80-4c78-bce7-7ab9fd2fecc2" />
 
 <br><br>
 
 2. У вкладці «Списки фільтрів» прокрутіть до розділу «Імпорт» та розкрийте його. Вставте URL фільтра у поле і натисніть кнопку «Застосувати зміни» у верхньому лівому куті.
 
-<img width="1040" height="643" src="https://github.com/user-attachments/assets/1b8fe685-9f92-4f8d-ac2f-016615d966a5" />
+<img width="642" height="743" alt="002" src="https://github.com/user-attachments/assets/5197bba3-da8a-4ac2-be00-8a97651fd4d3" />
 
 <br><br>
 
 > [!TIP]
-> Рекомендуємо вимкнути фільтр 🇺🇦 ua: AdGuard Ukrainian, який розробляють росіяни та який не забезпечує ефективне блокування реклами на українських сайтах.
+> Рекомендуємо вимкнути фільтр `ua: AdGuard Ukrainian`, який розробляють росіяни та який не забезпечує ефективне блокування реклами на українських сайтах.
 
 
