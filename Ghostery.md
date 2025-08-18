@@ -1,6 +1,6 @@
 ## Ghostery
 
-1. Натисніть на розширення Ghostery та виберіть пункт Ad-Blocking.
+1. Натисніть іконку розширення Ghostery на панелі інструментів браузера та виберіть пункт Ad-Blocking.
 
 <img width="430" height="574" alt="001" src="https://github.com/user-attachments/assets/b1b4533f-55d7-4bff-a3ef-9bc8e493bbbb" />
 
