@@ -2,7 +2,7 @@
 
 1. Натисніть іконку розширення Ghostery на панелі інструментів браузера та виберіть пункт меню Ad-Blocking.
 
-<img width="430" height="574" alt="001" src="https://github.com/user-attachments/assets/b1b4533f-55d7-4bff-a3ef-9bc8e493bbbb" />
+<img width="430" height="574" alt="479173553-b1b4533f-55d7-4bff-a3ef-9bc8e493bbbb" src="https://github.com/user-attachments/assets/1c24b3cb-f86d-48d4-a28f-454a937ad7f5" />
 
 <br><br>
 
