@@ -1,6 +1,6 @@
 ## uBlock Origin
 
-1. Натисніть на розширення uBlock Origin та виберіть піктограму шестерні.
+1. Натисніть іконку uBlock Origin на панелі інструментів браузера та виберіть піктограму шестерні.
 
 <img width="312" height="445" alt="001" src="https://github.com/user-attachments/assets/c2ce613b-cf80-4c78-bce7-7ab9fd2fecc2" />
 
